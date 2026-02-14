@@ -1,4 +1,10 @@
-## Hi there 👋
+## Hi! I'm Noreen
+### a 3D Artist with an interest in everything tech
+
+#### currently:
+#### - 👾 learning Java, Python and HTML
+#### - 🌱 currently creating my dream game
+#### - 🎨 pursuing a Computer Science Degree
 
 <!--
 **brewingapotion/brewingapotion** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
