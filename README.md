@@ -6,6 +6,8 @@
 #### - 🌱 currently creating my dream game
 #### - 🎨 pursuing a Computer Science Degree
 
+_check out my neocities page: https://neocities.org/site_files/text_editor?filename=index.html_
+
 <!--
 **brewingapotion/brewingapotion** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
